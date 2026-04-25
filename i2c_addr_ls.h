@@ -1,7 +1,43 @@
 /*
+##
+##                  _____
+##                 /   _)))
+##                /   / 6 6
+##               (   (    \         Hey babe, look at this damn cool
+##               /  ,' __=          code i found on the internet!
+##              / __) /_  )        ______________________________________
+##             ( /   ~  `(                 /                             
+##              / / .) .) )     ../////      _____________        win'98
+##             ( /\    (_       \   , ,     |        '\\\\\\            
+##              \| \  '  \       C    \     |        ' ____|_           
+##              :o /      \       \D_/      |   +    '||::::::          
+##               /\    _/  )   ___| (___    |        '||_____|          
+##               \/     )  |  /  \ ~ /  \   \'_______|_____|            
+##                |    /   | /'\  \_/ _' \  ___/____|___\___            
+##             ___|___/\___|(  <_ _____|/_\|    _    '  <<<:|           
+##            /              '-/ \________ |_________'___o_o|
+##           /                 \~/::::::::|                  \
+##          /                  '=========='                   \
+##         /___________________________________________________\     
+##           |                                               |         .__
+##           |                                               |    .___/____\
+##                                                                         #
+## +--------------------------------------------------------------------+  #
+## |  copyNotRight (c) 1984-EOL                                         |  #
+## |  License      : BSM-BullSHitMaker.txt                              |  #
+## |  author       : Silas Mariusz Grzybacz                             |  #
+## |  RELEASED FOR : DevSpark & forum.qnap.net.pl                       |  #
+## +--------------------------------------------------------------------+  #
+##                                                                         #
+############################################################################
+*/
+
+/*
  * I2C Address Lookup Library (i2c_addr_ls.h)
- * Automatically generated based on Adafruit, SparkFun, and DFRobot product catalogs.
- * Provides easy mapping of I2C addresses to sensor names and descriptions.
+ * Automatically generated based on Adafruit, SparkFun, and DFRobot 
+ * product catalogs.
+ * Provides easy mapping of I2C addresses to sensor names 
+ * and descriptions.
  */
 
 #pragma once
