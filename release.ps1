@@ -23,7 +23,7 @@ git add .
 # Commit, tag, and push
 git commit -m "Release $VersionTag"
 git tag $VersionTag
-git push origin main
+git push origin HEAD
 git push origin $VersionTag
 
 Write-Host "✅ Successfully bumped, committed, and pushed tag $VersionTag to GitHub!" -ForegroundColor Green

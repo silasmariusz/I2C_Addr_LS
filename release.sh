@@ -20,7 +20,7 @@ sed -i "s/^version=.*/version=$NEW_VERSION/" library.properties
 git add .
 git commit -m "Release $VERSION_TAG"
 git tag $VERSION_TAG
-git push origin main
+git push origin HEAD
 git push origin $VERSION_TAG
 
 echo "✅ Successfully bumped, committed, and pushed tag $VERSION_TAG to GitHub!"
