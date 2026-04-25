@@ -1,0 +1,19 @@
+{
+  "name": "I2C_Addr_LS",
+  "version": "1.0.0",
+  "description": "Comprehensive I2C address lookup library with mappings for Adafruit, SparkFun, DFRobot modules, and AirSense components.",
+  "keywords": ["i2c", "address", "scanner", "lookup", "sensors", "airsense"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/silasmariusz/I2C_Addr_LS"
+  },
+  "authors": [
+    {
+      "name": "Silas Mariusz Grzybacz",
+      "email": "silas@qnapclub.pl"
+    }
+  ],
+  "frameworks": ["arduino", "espidf"],
+  "platforms": ["espressif32", "ststm32", "atmelsam", "nordicnrf52"],
+  "headers": ["i2c_addr_ls.h"]
+}
